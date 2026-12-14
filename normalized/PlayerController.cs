@@ -4,7 +4,9 @@ public class PlayerController : MonoBehaviour
 {
     void Start()
     {
-        Vector3 direction = new Vector3(1.0f, 0.0f, 1.0f);
+        Vector3 direction;
+        
+        direction = new Vector3(1.0f, 0.0f, 1.0f);
         Debug.Log(direction);
         Debug.Log(direction.magnitude);
         Debug.Log(direction.normalized);
